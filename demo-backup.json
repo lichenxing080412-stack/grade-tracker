@@ -1,0 +1,99 @@
+{
+  "app": "grade-tracker",
+  "version": 1,
+  "exportedAt": "2026-11-30T18:00:00.000Z",
+  "courses": [
+    {
+      "id": "demo-math241",
+      "name": "MATH 241",
+      "semester": "Fall 2026",
+      "credits": 4,
+      "targetLetter": "A-",
+      "categories": [
+        {
+          "id": "m-hw",
+          "name": "Homework",
+          "weight": 15,
+          "dropLowest": 1,
+          "scores": [
+            { "id": "m-hw1", "name": "Homework 1", "earned": 18, "possible": 20 },
+            { "id": "m-hw2", "name": "Homework 2", "earned": 10, "possible": 20 },
+            { "id": "m-hw3", "name": "Homework 3", "earned": 19, "possible": 20 }
+          ]
+        },
+        {
+          "id": "m-mid1",
+          "name": "Midterm exam 1",
+          "weight": 18,
+          "scores": [{ "id": "m-m1", "name": "Midterm 1", "earned": 84, "possible": 100 }]
+        },
+        {
+          "id": "m-mid2",
+          "name": "Midterm exam 2",
+          "weight": 18,
+          "scores": [{ "id": "m-m2", "name": "Midterm 2", "earned": 86, "possible": 100 }]
+        },
+        {
+          "id": "m-mid3",
+          "name": "Midterm exam 3",
+          "weight": 18,
+          "scores": [{ "id": "m-m3", "name": "Midterm 3", "earned": 88, "possible": 100 }]
+        },
+        { "id": "m-final", "name": "Comprehensive final exam", "weight": 31, "scores": [] }
+      ],
+      "deadlines": [
+        { "id": "m-d1", "name": "Homework 12", "date": "2026-12-02", "time": "17:00", "categoryId": "m-hw", "done": false, "hours": 2 },
+        { "id": "m-d2", "name": "Final exam", "date": "2026-12-14", "time": "08:00", "categoryId": "m-final", "done": false, "hours": 12 }
+      ]
+    },
+    {
+      "id": "demo-hist104",
+      "name": "HIST 104",
+      "semester": "Fall 2026",
+      "credits": 3,
+      "targetLetter": "A-",
+      "categories": [
+        {
+          "id": "h-essays",
+          "name": "Essays",
+          "weight": 60,
+          "scores": [
+            { "id": "h-e1", "name": "Essay 1", "earned": 88, "possible": 100 },
+            { "id": "h-e2", "name": "Essay 2", "earned": 90, "possible": 100 }
+          ]
+        },
+        { "id": "h-final", "name": "Final exam", "weight": 40, "scores": [] }
+      ],
+      "deadlines": [
+        { "id": "h-d1", "name": "Essay 3 outline", "date": "2026-12-04", "time": "23:59", "categoryId": "h-essays", "done": false, "hours": 3 },
+        { "id": "h-d2", "name": "Final exam", "date": "2026-12-11", "time": "13:30", "categoryId": "h-final", "done": false, "hours": 8 }
+      ]
+    },
+    {
+      "id": "demo-math221",
+      "name": "MATH 221",
+      "semester": "Spring 2026",
+      "credits": 4,
+      "categories": [
+        {
+          "id": "c-hw",
+          "name": "Homework",
+          "weight": 40,
+          "scores": [{ "id": "c-h1", "name": "Homework average", "earned": 96, "possible": 100 }]
+        },
+        {
+          "id": "c-final",
+          "name": "Final exam",
+          "weight": 60,
+          "scores": [{ "id": "c-f1", "name": "Final", "earned": 93, "possible": 100 }]
+        }
+      ],
+      "deadlines": []
+    }
+  ],
+  "profile": { "nickname": "Demo", "avatar": "🐰", "birthday": "" },
+  "pastGpa": null,
+  "weeklyHours": [4, 3, 3, 3, 3, 3, 4],
+  "buddy": null,
+  "theme": null
+}
